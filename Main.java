@@ -13,8 +13,8 @@ public class Main {
         account2.withdraw(900.0);
 
         System.out.println("\nAccount 3 operations:");
-        account3.deposite(500.0);
-        account4.withdraw(450.0);
+        account3.deposit(500.0);
+        account3.withdraw(450.0);
 
         System.out.println("\nAccount 1 details:");
         account1.displayDetails();
